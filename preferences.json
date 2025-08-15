@@ -1,0 +1,6 @@
+{
+  "search_range": 1000,
+  "poi_restaurants": true,
+  "poi_attractions": false,
+  "poi_others": false
+}
